@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "971928874499",
+    "project_id": "flash-card-5cbc9",
+    "storage_bucket": "flash-card-5cbc9.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:971928874499:android:67b1e04633a79e1310a836",
+        "android_client_info": {
+          "package_name": "com.example.flashcard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRlOrwWuitN73F6DMvO-0_fOL1zwvg9xM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:971928874499:android:67d6421a3cda314d10a836",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRlOrwWuitN73F6DMvO-0_fOL1zwvg9xM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

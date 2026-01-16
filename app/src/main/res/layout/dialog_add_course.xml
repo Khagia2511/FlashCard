@@ -1,0 +1,27 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/topic1"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:layout_marginBottom="16dp"
+    android:orientation="vertical">
+    <EditText
+        android:id="@+id/terminology"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:hint="Thuật ngữ" />
+
+    <EditText
+        android:id="@+id/define"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:hint="Định nghĩa" />
+
+    <Button
+        android:id="@+id/add"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:hint="Thêm" />
+
+</LinearLayout>
